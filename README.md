@@ -1,6 +1,6 @@
 ### Datta Mullapudi
 
-Mechatronics senior at Texas A&M, interested in building and testing electromechanical systems.
+Mechatronics senior at Texas A&M, interested in building and testing electromechanical systems. Graduating December 2027, looking for Summer 2027 internships.
 
 At Tata Advanced Systems I automated AS9102 first article inspection data extraction and built a CMM-to-SPC reporting pipeline. Since 2022 I have run a mobile auto repair business, which is where I learned vehicle diagnostics and CAN bus. The projects below carry that into code: CAD that is generated and checked by software, streaming data validation, and bare-metal embedded work.
 
