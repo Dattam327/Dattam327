@@ -2,7 +2,7 @@
 
 Mechatronics senior at Texas A&M. I work on test, manufacturing and quality engineering: measurement benches, inspection automation, and CAD that is generated and checked from code.
 
-Previously automated AS9102 first article inspection and CMM-to-SPC reporting at Tata Advanced Systems. Since 2022 I have run a mobile auto repair business, which is where I learned vehicle diagnostics and CAN bus.
+At Tata Advanced Systems I automated AS9102 first article inspection data extraction and built a CMM-to-SPC reporting pipeline. Since 2022 I have run a mobile auto repair business, which is where I learned vehicle diagnostics and CAN bus.
 
 #### Projects
 
